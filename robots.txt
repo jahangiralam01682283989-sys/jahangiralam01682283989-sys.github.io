@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jahangiralam01682283989-sys.github.io/sitemap.xml
